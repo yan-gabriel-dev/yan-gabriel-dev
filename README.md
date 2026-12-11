@@ -12,8 +12,8 @@ Atualmente aprofundo minha formação prática no **Full Stack Club**, com foco 
 
 ## 📌 Projetos
 
-- **[trabalho-livraria](https://github.com/silvagabrielsantos15-alt/trabalho-livraria)** — sistema de livraria desenvolvido em versões com Angular, React e Next.js, com servidor próprio.
-- **[trabalho-dgt2820](https://github.com/silvagabrielsantos15-alt/trabalho-dgt2820)** — exercícios e projetos acadêmicos em HTML, CSS e JavaScript.
+- **[trabalho-livraria](https://github.com/yan-gabriel-dev/trabalho-livraria)** — sistema de livraria desenvolvido em versões com Angular, React e Next.js, com servidor próprio.
+- **[trabalho-dgt2820](https://github.com/yan-gabriel-dev/trabalho-dgt2820)** — exercícios e projetos acadêmicos em HTML, CSS e JavaScript.
 - **[Portfólio](https://yangabriel.vercel.app)** — página pessoal com minha formação, áreas de foco e projetos.
 
 ## 📫 Contato
