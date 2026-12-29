@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://yangabriel.vercel.app/og-image.jpg" alt="Yan Gabriel — Desenvolvimento Full Stack" width="720" />
+</p>
+
 # Olá, eu sou o Yan Gabriel 👋
 
 Desenvolvedor Full Stack em formação, estudante de **Desenvolvimento Full Stack na Estácio** e profissional de TI desde 2021, atuando com suporte a usuários, sistemas e redes na Disbel Distribuidora de Cosméticos, em Aracaju/SE.
